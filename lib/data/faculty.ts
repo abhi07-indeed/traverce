@@ -25,14 +25,6 @@ const HOD_NODE_BY_CLUSTER: Record<string, string> = {
 const source: FacultyCabinSource[] = [
   {
     "floor": 2,
-    "room": "S-201",
-    "professors": [
-      "Dr. Selva Kumar S"
-    ],
-    "designation": "Prof & Head Cluster C"
-  },
-  {
-    "floor": 2,
     "room": "S-204",
     "professors": [
       "Dr. Shubha Rao V"
@@ -43,9 +35,9 @@ const source: FacultyCabinSource[] = [
     "floor": 2,
     "room": "S-205",
     "professors": [
-      "Kanchana M Dixit",
+      "Mahalakshmi Manasa P",
       "Chaitra S P",
-      "Mahalakshmi Manasa P"
+      "Kanchana M Dixit"
     ]
   },
   {
@@ -62,8 +54,8 @@ const source: FacultyCabinSource[] = [
     "room": "S-207",
     "professors": [
       "Manasa M",
-      "Amrutha Varshini A S",
-      "Thejaswini D"
+      "Thejaswini D",
+      "Amrutha Varshini A S"
     ]
   },
   {
@@ -72,16 +64,16 @@ const source: FacultyCabinSource[] = [
     "professors": [
       "Roopashree C S",
       "Dr. Shwetha K S",
-      "Rashmi Basavaraj P"
+      "Rashmi Basavaraj Paruti"
     ]
   },
   {
     "floor": 2,
     "room": "S-209",
     "professors": [
-      "Dr. Priyanka C H",
-      "Megavalli M",
-      "Dr. Adarsha Sagar H V"
+      "Dr. Adarsha Sagar H V",
+      "Dr. Priyanka Chandrashekhar Hiremath",
+      "Megavalli M"
     ]
   },
   {
@@ -95,34 +87,51 @@ const source: FacultyCabinSource[] = [
   },
   {
     "floor": 2,
-    "room": "S-211",
+    "room": "S-212",
     "professors": [
-      "Dr. Latha N R"
-    ],
-    "designation": "Prof & Head Cluster D"
+      "Mohan M"
+    ]
   },
   {
     "floor": 2,
-    "room": "S-214",
+    "room": "S-213",
     "professors": [
-      "Dr. Sreelatha R"
-    ],
-    "designation": "Prof & Head Cluster E"
+      "Anita Harish Kenchannavar",
+      "Dr. Birajdar Priyanka Ashok"
+    ]
+  },
+  {
+    "floor": 2,
+    "room": "S-215",
+    "professors": [
+      "Ananya S G",
+      "Rachana M S",
+      "Dr. Sarkunavathi A",
+      "Muthurani N H"
+    ]
+  },
+  {
+    "floor": 2,
+    "room": "S-216",
+    "professors": [
+      "Dr. Rajeshwari B S",
+      "Dr. Shashikala"
+    ]
   },
   {
     "floor": 2,
     "room": "S-217",
     "professors": [
-      "Dr. Selva Kumar S",
-      "Basavaraj Jakkali"
+      "Basavaraj Jakkali",
+      "Dr. Selva Kumar S"
     ]
   },
   {
     "floor": 2,
     "room": "S-218",
     "professors": [
-      "Dr. Sarala D V",
       "Supreeth S",
+      "Dr. Sarala D V",
       "Rohith Vaidya K"
     ]
   },
@@ -130,16 +139,40 @@ const source: FacultyCabinSource[] = [
     "floor": 2,
     "room": "S-219",
     "professors": [
-      "Smt. Anusha S",
-      "Smt. Megha J",
-      "Ms. Leelavathi B"
+      "Megha J",
+      "Anusha S",
+      "Leelavathi B"
     ]
   },
   {
     "floor": 2,
-    "room": "S-225",
+    "room": "S-220",
     "professors": [
-      "Dr. Amith Shekhar C"
+      "Sonika Sharma D",
+      "Mayanka Gupta"
+    ]
+  },
+  {
+    "floor": 2,
+    "room": "S-221",
+    "professors": [
+      "Geetha N",
+      "Rashmi H"
+    ]
+  },
+  {
+    "floor": 2,
+    "room": "S-222",
+    "professors": [
+      "Dr. Nandhini Vineeth",
+      "Dr. K Panimozhi"
+    ]
+  },
+  {
+    "floor": 2,
+    "room": "S-226",
+    "professors": [
+      "Sindhoor N"
     ]
   },
   {
@@ -332,15 +365,15 @@ const source: FacultyCabinSource[] = [
     "floor": 4,
     "room": "S-401",
     "professors": [
-      "Saritha A N",
-      "Pradeep S"
+      "Pradeep S",
+      "Saritha A N"
     ]
   },
   {
     "floor": 4,
     "room": "S-402",
     "professors": [
-      "Dr. Roopashree S",
+      "Vikranth B M",
       "Syed Akram"
     ]
   },
@@ -348,35 +381,25 @@ const source: FacultyCabinSource[] = [
     "floor": 4,
     "room": "S-403",
     "professors": [
-      "Dr. Bhavani K",
-      "Dr. Sarkunavathi A",
-      "Sheetal V A"
+      "Sheetal V A",
+      "Dr. Bhavani K"
     ]
   },
   {
     "floor": 4,
     "room": "S-404",
     "professors": [
-      "Monisha G B",
       "Rekha G S",
-      "Ms. Surabhi S",
-      "Antara Roy Choudhury"
+      "Antara R C",
+      "Surabhi S",
+      "Monisha G B"
     ]
   },
   {
     "floor": 4,
     "room": "S-405",
     "professors": [
-      "Dr. Shyamala G",
       "Dr. Latha N R"
-    ]
-  },
-  {
-    "floor": 4,
-    "room": "S-406",
-    "professors": [
-      "Dr. Pallavi G B",
-      "Dr. Asha G R"
     ]
   },
   {
@@ -384,24 +407,27 @@ const source: FacultyCabinSource[] = [
     "room": "S-407",
     "professors": [
       "Dr. Namratha M",
-      "Shreevatsa D S",
       "Swathi Sridharan",
-      "Ms. Srushti C S"
+      "Srushti C S",
+      "Shreevatsa D S"
     ]
   },
   {
     "floor": 4,
     "room": "S-408",
     "professors": [
-      "Shruti Hegdekar",
-      "Smt. Sandhya A Kulkarni",
-      "Smt. Ramya K M"
+      "Sandhya A Kulkarni",
+      "Ramya K M",
+      "Shruti Hegdekar"
     ]
   },
   {
     "floor": 4,
     "room": "S-409",
     "professors": [
+      "Dr. Seema Patil",
+      "Shravya A R",
+      "Sushma D",
       "Shruthi K",
       "Vishala G"
     ]
@@ -410,9 +436,9 @@ const source: FacultyCabinSource[] = [
     "floor": 4,
     "room": "S-410",
     "professors": [
-      "Pooja Ahuja S",
+      "Amruta",
       "Namitha S J",
-      "Ms. Amruta B"
+      "Pooja Ahuja S"
     ]
   },
   {
@@ -434,13 +460,14 @@ const source: FacultyCabinSource[] = [
     "room": "S-413",
     "professors": [
       "Madhavi R P",
-      "Vikranth B M"
+      "Dr. Roopashree S"
     ]
   },
   {
     "floor": 4,
     "room": "S-414",
     "professors": [
+      "Dr. G Varaprasad",
       "Dr. Kayarvizhy N"
     ]
   },
@@ -448,68 +475,53 @@ const source: FacultyCabinSource[] = [
     "floor": 4,
     "room": "S-415",
     "professors": [
-      "Dr. Kavitha Sooda",
-      "Dr. Seema Patil"
+      "Dr. Kavitha Sooda"
+    ]
+  },
+  {
+    "floor": 4,
+    "room": "S-416",
+    "professors": [
+      "Prashant Koparde",
+      "Dr. Laxman Singh",
+      "Amith Pradhaan"
     ]
   },
   {
     "floor": 4,
     "room": "S-417",
     "professors": [
-      "Dr. Raghavendra C K",
-      "Dr. Naresh E"
+      "Dr. Naresh E",
+      "Dr. Raghavendra C K"
     ]
   },
   {
     "floor": 4,
     "room": "S-420",
     "professors": [
+      "Rajeshwari Madli",
+      "Lakshmi Neelima",
       "Dr. Prameetha Pai",
       "Sunayana S",
-      "Rajeshwari Madli",
-      "Smt. Shravya A R"
+      "Anusha V (new)",
+      "S R Sheetal"
     ]
   },
   {
     "floor": 4,
     "room": "S-421",
     "professors": [
-      "Smt. Radhika A D",
-      "Smt. Sneha S Bagalkot",
-      "Smt. Sowmya T",
-      "Ms. Ambuja K",
-      "Ms. Sneha P"
-    ]
-  },
-  {
-    "floor": 4,
-    "room": "S-422",
-    "professors": [
-      "Dr. Chaitra R",
-      "Sushma D"
-    ]
-  },
-  {
-    "floor": 4,
-    "room": "S-423",
-    "professors": [
-      "Surabhi S",
-      "Pallavi C V"
-    ]
-  },
-  {
-    "floor": 4,
-    "room": "S-424",
-    "professors": [
-      "Bhavana R H",
-      "Anusha V"
+      "Radhika A D",
+      "Sowmya T",
+      "Dr. Sneha S Bagalkot",
+      "Ambuja K",
+      "Sneha P"
     ]
   },
   {
     "floor": 4,
     "room": "S-425",
     "professors": [
-      "Lakshmi Neelima",
       "Rezni S"
     ]
   },
@@ -574,6 +586,51 @@ const source: FacultyCabinSource[] = [
   },
   {
     "floor": 5,
+    "room": "S-509",
+    "professors": [
+      "Monisha H M",
+      "Dr. Nalina V"
+    ]
+  },
+  {
+    "floor": 5,
+    "room": "S-510",
+    "professors": [
+      "Dr. Shubha Rao V"
+    ]
+  },
+  {
+    "floor": 5,
+    "room": "S-511",
+    "professors": [
+      "Dr. Nalini M K",
+      "Dr. Swetha P C"
+    ]
+  },
+  {
+    "floor": 5,
+    "room": "S-512",
+    "professors": [
+      "Dr. Radhika K R"
+    ]
+  },
+  {
+    "floor": 5,
+    "room": "S-513",
+    "professors": [
+      "Manjula S",
+      "Sreevidya B S"
+    ]
+  },
+  {
+    "floor": 5,
+    "room": "S-514",
+    "professors": [
+      "Dr. Sheela S V"
+    ]
+  },
+  {
+    "floor": 5,
     "room": "S-516",
     "professors": [
       "Rashmi K B",
@@ -584,7 +641,7 @@ const source: FacultyCabinSource[] = [
     "floor": 5,
     "room": "S-517",
     "professors": [
-      "Dr. Namratha K R",
+      "Dr. Mamatha K R",
       "Dr. Vanishri Arun"
     ]
   },
@@ -593,6 +650,14 @@ const source: FacultyCabinSource[] = [
     "room": "S-521",
     "professors": [
       "Dr. Sudhamani M V"
+    ]
+  },
+  {
+    "floor": 5,
+    "room": "S-522",
+    "professors": [
+      "Divyashree S",
+      "Arpitha"
     ]
   },
   {
@@ -629,6 +694,15 @@ const source: FacultyCabinSource[] = [
       "Dr. Dakshayini M"
     ],
     "designation": "Professor & HOD MEL"
+  },
+  {
+    "floor": 5,
+    "room": "NBA Record Room",
+    "professors": [
+      "Prof. Ranjini H",
+      "Prof. Shreya R",
+      "Prof. Vaishnavi R"
+    ]
   },
   {
     "floor": 7,

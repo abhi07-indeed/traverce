@@ -1,5 +1,6 @@
 import { floor2 } from "./graph_floor2";
 import { floor4 } from "./graph_floor4";
+import { floor5 } from "./graph_floor5";
 import {
   buildGraph,
   findPath,
@@ -18,11 +19,12 @@ import type {
   RoutePlan,
 } from "./types";
 
-export const FLOOR_KEYS: FloorKey[] = ["floor2", "floor4"];
+export const FLOOR_KEYS: FloorKey[] = ["floor2", "floor4", "floor5"];
 
 export const FLOORS: Record<FloorKey, FloorData> = {
   floor2,
   floor4,
+  floor5,
 };
 
 function makeNames(nodes: PlaceNode[], width: number, height: number) {
@@ -60,6 +62,7 @@ function makeNames(nodes: PlaceNode[], width: number, height: number) {
 export const FLOOR_GRAPHS: Record<FloorKey, Graph> = {
   floor2: buildGraph(floor2),
   floor4: buildGraph(floor4),
+  floor5: buildGraph(floor5),
 };
 
 export const FLOOR_NAMES: Record<FloorKey, Record<string, string>> = {
@@ -72,6 +75,11 @@ export const FLOOR_NAMES: Record<FloorKey, Record<string, string>> = {
     Object.values(FLOOR_GRAPHS.floor4.nodes),
     floor4.width,
     floor4.height,
+  ),
+  floor5: makeNames(
+    Object.values(FLOOR_GRAPHS.floor5.nodes),
+    floor5.width,
+    floor5.height,
   ),
 };
 
@@ -214,13 +222,15 @@ function buildRouteLeg(
   };
 }
 
-const SHARED_CONNECTOR_IDS = Object.values(FLOOR_GRAPHS.floor2.nodes)
-  .filter(
-    (node) =>
-      (node.type === "lift" || node.type === "stairs") &&
-      Boolean(FLOOR_GRAPHS.floor4.nodes[node.id]),
-  )
-  .map((node) => node.id);
+function sharedConnectorIds(fromFloor: FloorKey, toFloor: FloorKey): string[] {
+  return Object.values(FLOOR_GRAPHS[fromFloor].nodes)
+    .filter(
+      (node) =>
+        (node.type === "lift" || node.type === "stairs") &&
+        Boolean(FLOOR_GRAPHS[toFloor].nodes[node.id]),
+    )
+    .map((node) => node.id);
+}
 
 export function computeRoute(
   fromEncoded: string | null | undefined,
@@ -250,13 +260,14 @@ export function computeRoute(
     };
   }
 
-  const liftOnlyIds = SHARED_CONNECTOR_IDS.filter(
+  const connectorIds = sharedConnectorIds(from.floorKey, to.floorKey);
+  const liftOnlyIds = connectorIds.filter(
     (id) => FLOOR_GRAPHS[from.floorKey].nodes[id].type === "lift",
   );
   const candidates =
     options?.preferLift && liftOnlyIds.length > 0
       ? liftOnlyIds
-      : SHARED_CONNECTOR_IDS;
+      : connectorIds;
 
   let best: {
     connectorId: string;

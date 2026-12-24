@@ -843,15 +843,23 @@ const source: FacultyCabinSource[] = [
   }
 ];
 
+const ROOM_NODE_ALIASES: Record<string, string> = {
+  "FR-518": "S_518",
+  "FR-519": "S_519",
+  "FR-524": "S_524",
+  "NBA Record Room": "NBA_RECORD_ROOM",
+};
+
 function floorKeyFor(floor: number | null): FloorKey | undefined {
   if (floor === 2) return "floor2";
   if (floor === 4) return "floor4";
+  if (floor === 5) return "floor5";
   return undefined;
 }
 
 export const FACULTY_CABINS: FacultyCabin[] = source.map((cabin) => {
   const floorKey = floorKeyFor(cabin.floor);
-  const nodeId = cabin.room.replaceAll("-", "_");
+  const nodeId = ROOM_NODE_ALIASES[cabin.room] ?? cabin.room.replaceAll("-", "_");
   const nodes = floorKey ? FLOORS[floorKey].nodes : [];
   const cluster = cabin.designation?.match(/Cluster ([A-E])/i)?.[1].toUpperCase();
   const hodNodeId = cluster ? HOD_NODE_BY_CLUSTER[cluster] : undefined;

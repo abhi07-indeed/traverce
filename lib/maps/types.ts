@@ -51,7 +51,7 @@ export interface PathResult {
   pixels: number;
 }
 
-export type FloorKey = "floor2" | "floor4";
+export type FloorKey = "floor2" | "floor4" | "floor5";
 
 export interface PlaceOption {
   value: string;
